@@ -1,0 +1,4 @@
+.env
+/src/generated/prisma
+core_modules.txt
+plan_day_by_day.txt
